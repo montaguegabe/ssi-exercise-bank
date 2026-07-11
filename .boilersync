@@ -1,0 +1,16 @@
+{
+  "template": "https://github.com/openbase-community/templates.git#skills",
+  "template_commit": "00040c2dc82463468f80a34f5dcfd387c125fe4f",
+  "name_snake": "ssi_exercise_bank",
+  "name_pretty": "SSI Exercise Bank",
+  "variables": {
+    "name_snake": "ssi_exercise_bank",
+    "name_pretty": "SSI Exercise Bank",
+    "name_kebab": "ssi-exercise-bank",
+    "repo_name_kebab": "ssi-exercise-bank",
+    "repo_name_pretty": "SSI Exercise Bank",
+    "author_github_name": "montaguegabe",
+    "skill_description": "Builds science-backed single-session intervention worksheets for the MindBodySpace audience.",
+    "skill_trigger_summary": "single-session interventions, SSI worksheets, self-guided mental health exercises, resilience activities, or MindBodySpace worksheet generation"
+  }
+}
